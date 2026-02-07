@@ -1,0 +1,167 @@
+/* Styles globaux */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.page-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.main-title {
+    font-size: 28px;
+    color: #303070; /* Bleu foncé */
+    margin: 0;
+}
+
+.last-name {
+    color: #a00000; /* Rouge bordeaux */
+    text-transform: uppercase;
+}
+
+.banner-container {
+    max-width: 250px;
+}
+
+.banner-img {
+    width: 100%;
+    height: auto;
+}
+
+/* Navigation */
+.main-nav {
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    margin: 0;
+}
+
+.main-nav li a {
+    text-decoration: none;
+    color: #800000;
+    padding: 10px 15px;
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Layout Principal */
+.main-layout {
+    display: flex;
+    gap: 20px;
+}
+
+/* Menu Latéral Gauche */
+.sidebar {
+    flex: 0 0 160px;
+    background-color: #f9f9f9;
+    border: 1px solid #dcdcdc;
+    border-radius: 4px;
+    padding: 5px;
+    height: fit-content;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    padding: 8px 10px;
+    border-bottom: 1px solid #eee;
+    font-weight: bold;
+    font-size: 12px;
+    color: #444;
+}
+
+.sidebar li:last-child {
+    border-bottom: none;
+}
+
+/* Contenu Central */
+.content {
+    flex: 1;
+}
+
+.content h2 {
+    font-size: 22px;
+    color: #000;
+    margin-top: 0;
+}
+
+.content h3 {
+    color: #1a1a5e;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.course-section {
+    margin-bottom: 25px;
+}
+
+.content p {
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+/* Carte Profil Droite */
+.profile-card {
+    flex: 0 0 220px;
+    border: 1px solid #c0c0c0;
+    border-radius: 5px;
+    height: fit-content;
+    box-shadow: 2px 2px 5px #eee;
+}
+
+.profile-header {
+    background: #fff;
+    padding: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    border-bottom: 1px solid #a00000;
+    text-align: left;
+}
+
+.profile-body {
+    padding: 10px;
+}
+
+.profile-photo {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+}
+
+.profile-details {
+    text-align: center;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+.profile-details p {
+    margin: 3px 0;
+}
+
+.email {
+    color: #a00000;
+    text-decoration: underline;
+}
